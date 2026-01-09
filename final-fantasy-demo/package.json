@@ -1,0 +1,92 @@
+{
+  "name": "final-fantasy-demo",
+  "author": "Harrison Allen",
+  "version": "1.0.0",
+  "keywords": ["pebble-app"],
+  "private": true,
+  "dependencies": {},
+  "pebble": {
+    "displayName": "final-fantasy-demo",
+    "uuid": "15fb4e9f-7e36-4dc0-a506-fdc8aad716a2",
+    "sdkVersion": "3",
+    "enableMultiJS": true,
+    "targetPlatforms": [
+      "aplite",
+      "basalt",
+      "chalk",
+      "diorite",
+      "emery",
+      "flint"
+    ],
+    "watchapp": {
+      "watchface": true
+    },
+    "messageKeys": [
+      "dummy"
+    ],
+    "resources": {
+      "media": [
+        {
+          "type": "raw",
+          "name": "TILESHEET_WALK_01",
+          "file": "tilesheets/walk-sheet-01.bin"
+        },
+        {
+          "type": "raw",
+          "name": "TILESHEET_WALK_02",
+          "file": "tilesheets/walk-sheet-02.bin"
+        },
+        {
+          "type": "raw",
+          "name": "TILESHEET_WALK_03",
+          "file": "tilesheets/walk-sheet-03.bin"
+        },
+        {
+          "type": "raw",
+          "name": "TILESHEET_WALK_04",
+          "file": "tilesheets/walk-sheet-04.bin"
+        },
+        {
+          "type": "raw",
+          "name": "TILESHEET_WALK_05",
+          "file": "tilesheets/walk-sheet-05.bin"
+        },
+        {
+          "type": "raw",
+          "name": "TILESHEET_WALK_06",
+          "file": "tilesheets/walk-sheet-06.bin"
+        },
+        {
+          "type": "raw",
+          "name": "TILESHEET_WALK_07",
+          "file": "tilesheets/walk-sheet-07.bin"
+        },
+        {
+          "type": "raw",
+          "name": "TILESHEET_WALK_08",
+          "file": "tilesheets/walk-sheet-08.bin"
+        },
+        {
+          "type": "raw",
+          "name": "TILESHEET_WALK_09",
+          "file": "tilesheets/walk-sheet-09.bin"
+        },
+        {
+          "type": "raw",
+          "name": "TILESHEET_WALK_10",
+          "file": "tilesheets/walk-sheet-10.bin"
+        },
+        {
+          "type": "raw",
+          "name": "TILESHEET_WALK_11",
+          "file": "tilesheets/walk-sheet-11.bin"
+        },
+        {
+          "type": "raw",
+          "name": "TILESHEET_WALK_12",
+          "file": "tilesheets/walk-sheet-12.bin"
+        }
+      ]
+    }
+  }
+}

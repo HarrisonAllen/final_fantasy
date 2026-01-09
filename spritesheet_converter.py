@@ -147,7 +147,7 @@ def save_palettes_as_image(palettes, filename):
             palette_draw.rectangle((start, end), fill=color, width=0)
     palette_img.save(filename)
 
-def extract_tilesheet_tiles(tilesheet_image, sprite_width, sprite_height, more_rows=False):
+def extract_tilesheet_tiles(tilesheet_image, sprite_width, sprite_height, more_rows=True):
     tiles = []
     dims = tilesheet_image.size
 

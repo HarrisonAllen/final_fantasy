@@ -1,0 +1,4 @@
+.DS_Store
+build/
+final-fantasy-demo/wscript
+final-fantasy-demo/.lock-waf_darwin_build
